@@ -82,7 +82,7 @@ task-manager/
 - **React** - Chosen for its component-based architecture and excellent developer experience with hooks
 - **Vite** - Fast development server with hot module replacement (HMR) for instant feedback
 - **Functional Components + Hooks** - Modern React patterns using `useState` and `useEffect`
-- **CSS** - Custom CSS with design tokens for complete control over styling
+- **CSS** - Custom CSS with design for complete control over styling
 
 ### Architecture
 
